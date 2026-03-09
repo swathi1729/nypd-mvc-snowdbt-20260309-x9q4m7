@@ -11,9 +11,9 @@
 
 with source_data as (
 
-    select 1 as id_value
+    select 1 as id
     union all
-    select null as id_value
+    select null as id
 
 )
 
